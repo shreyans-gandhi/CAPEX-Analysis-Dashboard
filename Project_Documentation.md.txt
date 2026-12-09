@@ -1,0 +1,91 @@
+# CAPEX Analysis Dashboard – Technical Documentation
+
+## 1. Project Introduction
+
+The CAPEX Analysis Dashboard is a Business Intelligence project developed using Microsoft Power BI to analyze approved Capital Expenditure projects.
+
+The dashboard provides a structured view of investment allocation, project budgets, asset categories, and product-wise capital expenditure through interactive visualizations and KPI reporting.
+
+## 2. Project Objectives
+
+- Monitor approved capital expenditure.
+- Analyze the distribution of investment across categories.
+- Compare project costs and investment patterns.
+- Provide interactive reporting for financial analysis.
+- Improve visibility into capital allocation.
+
+## 3. Tools and Technologies
+
+| Tool | Purpose |
+|---|---|
+| Microsoft Excel | Source data preparation |
+| Power Query | Data transformation and cleaning |
+| Power BI | Dashboard development |
+| DAX | KPI calculations and analytical measures |
+| Data Modeling | Organizing data for reporting |
+| Data Visualization | Presenting analytical insights |
+
+## 4. Key Performance Indicators
+
+### Total Approved Budget
+Measures the overall approved capital expenditure represented in the dataset.
+
+### Total Projects
+Shows the number of projects included in the analysis.
+
+### Maximum Project Cost
+Identifies the highest project investment value.
+
+### Average Project Cost
+Calculates the average investment per project.
+
+## 5. Dashboard Components
+
+### KPI Cards
+Display important financial and project summary metrics.
+
+### Investment Type Analysis
+Provides a comparison of approved investment across investment categories.
+
+### Asset Class Analysis
+Visualizes capital allocation across different asset classes.
+
+### Product-wise CAPEX
+Highlights investment distribution across product categories.
+
+### Interactive Slicers
+Allow users to filter and explore dashboard information dynamically.
+
+## 6. Data Preparation
+
+A typical Power BI preparation workflow includes:
+
+1. Importing source data.
+2. Reviewing column names and data types.
+3. Handling missing or inconsistent values.
+4. Preparing numerical and categorical fields.
+5. Creating relationships where required.
+6. Validating data before visualization.
+
+## 7. Analytical Approach
+
+The dashboard combines financial summary indicators with category-level visualizations.
+
+Users can explore investment allocation, compare project categories, and analyze financial metrics through interactive filters.
+
+## 8. Skills Demonstrated
+
+- Power BI Dashboard Development
+- Data Cleaning and Transformation
+- Power Query
+- DAX Fundamentals
+- Data Modeling
+- KPI Design
+- Business Intelligence
+- Financial Data Visualization
+
+## 9. Confidentiality
+
+This documentation describes the project structure and analytical approach for portfolio purposes.
+
+Confidential company information, proprietary datasets, and the original internal Power BI file are excluded from this public repository.
